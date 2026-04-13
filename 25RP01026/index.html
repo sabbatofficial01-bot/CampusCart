@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StyleHub | Campus Fashion Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero-shell" id="home">
+    <nav class="site-nav">
+      <div class="logo">
+        <span>SH</span>
+        <div>
+          <h1>StyleHub</h1>
+          <p>Campus fashion for everyday confidence</p>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#collection">Collection</a>
+        <a href="#offers">Offers</a>
+        <a href="#order">Order</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <section class="hero-grid">
+      <div class="hero-text">
+        <span class="mini-label">Fashion Store Frontend</span>
+        <h2>Fresh campus fashion with a bold boutique feel.</h2>
+        <p>
+          This demo clothing website shows live date and time, an image slider,
+          order form validation, and interactive pricing for a modern online shopping experience.
+        </p>
+        <div class="live-strip">
+          <div>
+            <strong>Today</strong>
+            <p id="currentDate">Loading date...</p>
+          </div>
+          <div>
+            <strong>Now</strong>
+            <p id="currentTime">Loading time...</p>
+          </div>
+        </div>
+        <div class="hero-buttons">
+          <a href="#collection" class="button primary">Browse Styles</a>
+          <a href="#order" class="button ghost">Order Now</a>
+        </div>
+      </div>
+
+      <div class="hero-slider">
+        <div class="slide active">
+          <img src="Images/hoodie.webp" alt="Fashion hoodie product">
+          <div class="slide-note">Oversized hoodies made for lecture halls, coffee stops, and late-night study sessions</div>
+        </div>
+        <div class="slide">
+          <img src="Images/jeans-slim.webp" alt="Slim jeans fashion product">
+          <div class="slide-note">Slim jeans that balance comfort and a clean student streetwear look</div>
+        </div>
+        <div class="slide">
+          <img src="Images/sneakers.png" alt="Sneakers fashion product">
+          <div class="slide-note">Comfort-first sneakers for daily movement between classes and events</div>
+        </div>
+        <div class="slider-actions">
+          <button id="prevBtn" type="button">Prev</button>
+          <button id="nextBtn" type="button">Next</button>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="editorial-strip">
+      <div class="editorial-card dark-card">
+        <span class="mini-label">Style Direction</span>
+        <h3>Minimal, modern, and made for student life.</h3>
+      </div>
+      <div class="editorial-card light-card">
+        <span class="mini-label">Weekly Drop</span>
+        <p>New looks inspired by campus comfort, study-week movement, and simple streetwear layering.</p>
+      </div>
+      <div class="editorial-card accent-card">
+        <span class="mini-label">Fashion Note</span>
+        <p>Shop hoodies, denim, and sneakers in a layout built to look different from a traditional e-commerce template.</p>
+      </div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-title">
+        <span>New Arrivals</span>
+        <h3>Curated fashion picks</h3>
+      </div>
+
+      <div class="card-grid">
+        <article class="fashion-card">
+          <img src="Images/hoodie.webp" alt="Hoodie product">
+          <div class="card-body">
+            <span class="card-tag">Streetwear</span>
+            <h4>Urban Hoodie</h4>
+            <p>Soft cotton hoodie with relaxed fit and clean front pocket design.</p>
+            <strong>R429.99</strong>
+          </div>
+        </article>
+
+        <article class="fashion-card">
+          <img src="Images/hoodie.webp" alt="Zip hoodie product">
+          <div class="card-body">
+            <span class="card-tag">Layering</span>
+            <h4>Zip Hoodie</h4>
+            <p>Casual layering piece that works well for morning classes and cool evenings.</p>
+            <strong>R459.99</strong>
+          </div>
+        </article>
+
+        <article class="fashion-card">
+          <img src="Images/jeans-slim.webp" alt="Jeans product">
+          <div class="card-body">
+            <span class="card-tag">Denim</span>
+            <h4>Slim Fit Jeans</h4>
+            <p>Comfortable stretch denim with a neat silhouette for smart casual looks.</p>
+            <strong>R499.99</strong>
+          </div>
+        </article>
+
+        <article class="fashion-card">
+          <img src="Images/jeans-slim.webp" alt="Black jeans product">
+          <div class="card-body">
+            <span class="card-tag">Essentials</span>
+            <h4>Black Denim Jeans</h4>
+            <p>Versatile denim option that pairs well with hoodies, tees, and sneakers.</p>
+            <strong>R519.99</strong>
+          </div>
+        </article>
+
+        <article class="fashion-card">
+          <img src="Images/sneakers.png" alt="Sneakers product">
+          <div class="card-body">
+            <span class="card-tag">Footwear</span>
+            <h4>Campus Sneakers</h4>
+            <p>Stylish everyday sneakers built for movement, comfort, and versatility.</p>
+            <strong>R649.99</strong>
+          </div>
+        </article>
+
+        <article class="fashion-card">
+          <img src="Images/sneakers.png" alt="White sneakers product">
+          <div class="card-body">
+            <span class="card-tag">Street Step</span>
+            <h4>White Street Sneakers</h4>
+            <p>Clean sneaker look designed for all-day wear across campus routines.</p>
+            <strong>R679.99</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="offers" id="offers">
+      <div class="section-title">
+        <span>Creative Features</span>
+        <h3>What this website demonstrates</h3>
+      </div>
+
+      <div class="offer-grid">
+        <div class="offer-box">
+          <h4>Current Date and Time</h4>
+          <p>JavaScript updates the time every second to make the website feel live and dynamic.</p>
+        </div>
+        <div class="offer-box">
+          <h4>Image Slider</h4>
+          <p>The homepage slider rotates fashion images and allows manual navigation.</p>
+        </div>
+        <div class="offer-box">
+          <h4>Input Validation</h4>
+          <p>The order form checks names, email, phone number, item selection, quantity, and date.</p>
+        </div>
+        <div class="offer-box">
+          <h4>Total Price Calculator</h4>
+          <p>Users can instantly see the total cost based on the selected product and quantity.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="order-panel" id="order">
+      <div class="section-title">
+        <span>Fashion Order Form</span>
+        <h3>Shop your favorite look</h3>
+      </div>
+
+      <div class="order-grid">
+        <form id="fashionForm" novalidate>
+          <div class="input-group">
+            <label for="customerName">Customer Name</label>
+            <input id="customerName" type="text" placeholder="Enter full name">
+            <small class="error" id="customerNameError"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="customerEmail">Email Address</label>
+            <input id="customerEmail" type="email" placeholder="Enter email address">
+            <small class="error" id="customerEmailError"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="customerPhone">Phone Number</label>
+            <input id="customerPhone" type="tel" placeholder="Enter phone number">
+            <small class="error" id="customerPhoneError"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="itemSelect">Select Clothing Item</label>
+            <select id="itemSelect">
+              <option value="">Choose item</option>
+              <option value="429.99">Urban Hoodie</option>
+              <option value="459.99">Zip Hoodie</option>
+              <option value="499.99">Slim Fit Jeans</option>
+              <option value="519.99">Black Denim Jeans</option>
+              <option value="649.99">Campus Sneakers</option>
+              <option value="679.99">White Street Sneakers</option>
+            </select>
+            <small class="error" id="itemSelectError"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="itemSize">Clothing Size</label>
+            <select id="itemSize">
+              <option value="">Choose size</option>
+              <option value="S">Small</option>
+              <option value="M">Medium</option>
+              <option value="L">Large</option>
+              <option value="XL">Extra Large</option>
+            </select>
+            <small class="error" id="itemSizeError"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="itemQuantity">Quantity</label>
+            <input id="itemQuantity" type="number" min="1" max="8" value="1">
+            <small class="error" id="itemQuantityError"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="pickupDate">Pickup / Delivery Date</label>
+            <input id="pickupDate" type="date">
+            <small class="error" id="pickupDateError"></small>
+          </div>
+
+          <div class="input-group">
+            <label for="styleNotes">Style Notes</label>
+            <textarea id="styleNotes" rows="4" placeholder="Any color or preference notes?"></textarea>
+          </div>
+
+          <div class="price-box">
+            <span>Total Amount</span>
+            <strong id="totalAmount">R0.00</strong>
+          </div>
+
+          <button type="submit" class="button primary full-width">Submit Fashion Order</button>
+        </form>
+
+        <aside class="side-card">
+          <h4>Store Highlights</h4>
+          <ul>
+            <li>Different design from the first project</li>
+            <li>Fashion and clothing product focus</li>
+            <li>Responsive layout for mobile and desktop</li>
+            <li>Clean form interaction and user feedback</li>
+          </ul>
+          <div class="success-box" id="successBox"></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>StyleHub Fashion Store | HTML, CSS and JavaScript Project</p>
+    <p>Email: stylehub@demo.com | Contact: +27 71 123 4567</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
